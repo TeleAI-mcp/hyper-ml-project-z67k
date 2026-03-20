@@ -1,2 +1,3 @@
-# hyper-ml-project-z67k
-Automated issue comment bot repository
+# Hyper Ml Project Z67K
+
+Automated issue comment bot repository.
